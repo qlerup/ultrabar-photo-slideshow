@@ -27,7 +27,7 @@
               "type": "string",
               "default": "",
               "maxLength": 2048,
-              "help": "Choose up to 31 photos. They play in the order shown."
+              "help": "Choose up to 30 photos. Keep Studio connected to stream them in the order shown."
             }
           ]
         }
