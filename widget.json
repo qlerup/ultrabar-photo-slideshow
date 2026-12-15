@@ -28,6 +28,22 @@
               "default": "",
               "maxLength": 2048,
               "help": "Choose up to 30 photos. Keep Studio connected to stream them in the order shown."
+            },
+            {
+              "key": "transition",
+              "label": "Transition",
+              "type": "choice",
+              "default": "crossfade",
+              "options": [
+                {
+                  "value": "crossfade",
+                  "label": "Crossfade"
+                },
+                {
+                  "value": "instant",
+                  "label": "Instant"
+                }
+              ]
             }
           ]
         }
